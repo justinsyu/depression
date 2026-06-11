@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "treatment-resistant-depression",
+    "name": "Treatment-resistant depression",
+    "count": 17,
+    "branded_count": 2,
+    "investigational_count": 15,
+    "description": "Treatments for depression that has not responded to an adequate course of two or more antidepressants."
+  },
+  {
+    "slug": "postpartum-depression",
+    "name": "Postpartum depression",
+    "count": 9,
+    "branded_count": 2,
+    "investigational_count": 7,
+    "description": "Treatments for depression occurring in the postpartum period."
+  },
+  {
+    "slug": "bipolar-depression",
+    "name": "Bipolar depression",
+    "count": 22,
+    "branded_count": 6,
+    "investigational_count": 16,
+    "description": "Treatments for depressive episodes of bipolar I or bipolar II disorder."
+  },
+  {
+    "slug": "adjunctive-mdd",
+    "name": "Adjunctive MDD",
+    "count": 23,
+    "branded_count": 6,
+    "investigational_count": 17,
+    "description": "Agents added to an existing antidepressant for an inadequate response, rather than used as monotherapy."
+  },
+  {
+    "slug": "seasonal-affective-disorder",
+    "name": "Seasonal affective disorder",
+    "count": 2,
+    "branded_count": 2,
+    "investigational_count": 0,
+    "description": "Treatments for depressive episodes with a seasonal pattern."
+  },
+  {
+    "slug": "major-depressive-disorder",
+    "name": "Major depressive disorder",
+    "count": 115,
+    "branded_count": 30,
+    "investigational_count": 85,
+    "description": "Treatments indicated for or under study in major depressive disorder (MDD), the core unipolar depression population."
+  }
+]

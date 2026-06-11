@@ -1,0 +1,33 @@
+title: Depression Treatments Archive
+description: Structured catalog of branded marketed medications and Phase 2 or later investigational treatments for depression, browsable by company, indication, and mechanism.
+url: ""
+baseurl: "/depression"
+lang: en-US
+timezone: America/Los_Angeles
+maintainer: Justin Yu
+repository_url: "https://github.com/justinsyu/depression"
+
+markdown: kramdown
+theme: null
+
+plugins:
+  - jekyll-seo-tag
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      last_modified_at: 2026-06-08
+
+exclude:
+  - scripts/
+  - vendor/
+  - vendor/bundle/
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - next-steps-options.html
+  - options-fixed.png
+  - .playwright-mcp/
+  - .DS_Store
+  - tmp/

@@ -1,0 +1,114 @@
+/*
+ * Depression archive supplement to site.css.
+ * Re-enables hero/lead copy (the base sheet hides it) and adds the
+ * development-stage pill used in the treatment list right column.
+ */
+
+.hero > .lead,
+.company-hero .lead {
+  display: block;
+}
+
+.company-hero .lead {
+  color: var(--muted-strong);
+}
+
+/* Development-stage pill. Numbers map to stage_rank in treatments.json:
+   7 Marketed, 6 Phase 3, 5 Phase 2/3, 4 Phase 2b, 3 Phase 2, 2 Phase 1/2. */
+.stage-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.5rem;
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 2px;
+  background: var(--surface-soft);
+  color: var(--muted-strong);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.stage-pill.stage-7 {
+  border-color: rgba(0, 132, 79, 0.4);
+  background: rgba(0, 132, 79, 0.1);
+  color: var(--accent-green);
+}
+
+.stage-pill.stage-6 {
+  border-color: rgba(6, 37, 74, 0.4);
+  background: rgba(6, 37, 74, 0.08);
+  color: var(--accent-navy);
+}
+
+.stage-pill.stage-5 {
+  border-color: rgba(34, 179, 205, 0.45);
+  background: rgba(34, 179, 205, 0.12);
+  color: #0d6f80;
+}
+
+.stage-pill.stage-4 {
+  border-color: rgba(118, 166, 235, 0.5);
+  background: rgba(118, 166, 235, 0.14);
+  color: var(--accent-navy-alt);
+}
+
+.stage-pill.stage-3,
+.stage-pill.stage-2 {
+  border-color: var(--border-strong);
+  background: var(--surface-soft);
+  color: var(--muted-strong);
+}
+
+.company-card-logo-name {
+  display: inline-block;
+  max-width: min(11rem, 100%);
+  color: var(--card-primary);
+  font-size: 1.05rem;
+  font-weight: 750;
+  line-height: 1.05;
+}
+
+@media (max-width: 520px) {
+.company-card-logo-name {
+    font-size: 0.95rem;
+  }
+}
+
+.company-card-logos.logo-tall {
+  min-height: 4.35rem;
+  padding: 0.25rem 0 0.65rem;
+}
+
+.company-card-logos.logo-tall .company-card-logo {
+  height: 4.1rem;
+  max-width: 5.25rem;
+}
+
+.company-card-logos.logo-on-dark {
+  margin: 0.1rem -0.4rem 0.45rem;
+  padding: 0.5rem 0.75rem;
+  background: linear-gradient(135deg, #123155 0%, #246177 100%);
+  border-radius: 2px;
+}
+
+.company-card-logos.logo-lupin {
+  margin: 0.1rem -0.4rem 0.45rem;
+  padding: 0.55rem 0.85rem;
+  background: linear-gradient(135deg, #078f5c 0%, #19ca86 100%);
+  border: 1px solid rgba(7, 143, 92, 0.45);
+  border-radius: 2px;
+}
+
+.company-card-logos.logo-axsome {
+  min-height: 5.1rem;
+  padding: 0.15rem 0 0.55rem;
+}
+
+.company-card-logos.logo-axsome .company-card-logo {
+  height: 4.8rem;
+  max-width: min(9.5rem, 100%);
+}

@@ -1,0 +1,50 @@
+---
+layout: default
+---
+
+{% assign t = site.data.treatments | where: "id", page.treatment_id | first %}
+{% assign profile = site.data.companies | where: "slug", t.company_slug | first %}
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Drug","name":{{ t.name | jsonify }},"activeIngredient":{{ t.ingredient | jsonify }},"description":{{ t.mechanism | jsonify }},"url":"{{ t.source_url }}","manufacturer":{"@type":"Organization","name":{{ t.company | jsonify }}}}
+</script>
+
+<article class="document">
+  <header class="document-header" style="--company-primary: {{ profile.primary }}; --company-secondary: {{ profile.secondary }}; --company-accent: {{ profile.accent }};">
+    <div class="brand-chip-row">
+      <span class="brand-chip">{{ t.company_code }}</span>
+      <span class="brand-chip-sponsor">{{ t.type }}</span>
+    </div>
+    <h1>{{ t.name }}</h1>
+    <p class="document-provenance">{{ t.ingredient }}{% if t.mechanism %}. {{ t.mechanism }}{% endif %}</p>
+
+    <dl class="metadata">
+      <div><dt>Type</dt><dd>{{ t.type }}</dd></div>
+      <div><dt>Development stage</dt><dd>{{ t.stage }}</dd></div>
+      {% if t.status != "" %}<div><dt>Status</dt><dd>{{ t.status }}</dd></div>{% endif %}
+      <div><dt>Indication</dt><dd>
+        {% for slug in t.indication_tags %}<a href="{{ '/indications/' | append: slug | append: '/' | relative_url }}">{{ t.indication_labels[forloop.index0] }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}
+      </dd></div>
+      <div><dt>Mechanism category</dt><dd><a href="{{ '/mechanisms/' | append: t.mechanism_slug | append: '/' | relative_url }}">{{ t.mechanism_category }}</a></dd></div>
+      {% if t.route != "" %}<div><dt>Route</dt><dd>{{ t.route }}</dd></div>{% endif %}
+      {% if t.regions != "" %}<div><dt>Regions marketed</dt><dd>{{ t.regions }}</dd></div>{% endif %}
+      {% if t.generic != "" %}<div><dt>Generic available</dt><dd>{{ t.generic }}</dd></div>{% endif %}
+      {% if t.nct != "" and t.nct != "unconfirmed" %}<div><dt>Key trial</dt><dd>{{ t.nct }}</dd></div>{% endif %}
+      <div><dt>Company</dt><dd><a href="{{ profile.page_url | relative_url }}">{{ t.company }}</a></dd></div>
+    </dl>
+  </header>
+
+  {% if t.notes %}
+  <section>
+    <h2>Notes</h2>
+    <p class="document-provenance">{{ t.notes }}</p>
+  </section>
+  {% endif %}
+
+  <section class="document-actions">
+    {% if t.source_url contains "http" %}<a class="button button-primary" href="{{ t.source_url }}" target="_blank" rel="noopener">View source</a>{% endif %}
+    {% if t.publications_page and t.publications_page contains "http" %}<a class="button button-secondary" href="{{ t.publications_page }}" target="_blank" rel="noopener">Publications</a>{% endif %}
+    {% if t.medinfo_page and t.medinfo_page contains "http" %}<a class="button button-secondary" href="{{ t.medinfo_page }}" target="_blank" rel="noopener">Medical information</a>{% endif %}
+    <a class="button button-secondary" href="{{ '/treatments/' | relative_url }}">All treatments</a>
+  </section>
+</article>

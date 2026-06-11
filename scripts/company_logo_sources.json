@@ -1,0 +1,73 @@
+[
+  {
+    "slug": "ataibeckley",
+    "name": "AtaiBeckley",
+    "domain": "atai.com",
+    "status": "missing",
+    "error": "https://www.ataibeckley.com/_next/static/css/929a51fc2236d82c.css?dpl=dpl_HGFr8u9pTptJh9wXx6BNd97kWD8t: cannot identify image file <_io.BytesIO object at 0x000001AC0DC62480>; https://www.ataibeckley.com/_next/static/chunks/webpack-59a68238d3ab382c.js?dpl=dpl_HGFr8u9pTptJh9wXx6BNd97kWD8t: cannot identify image file <_io.BytesIO object at 0x000001AC0DC62480>; https://www.ataibeckley.com: cannot identify image file <_io.BytesIO object at 0x000001AC0DCF6CF0>"
+  },
+  {
+    "slug": "gsk",
+    "name": "GSK",
+    "domain": "gsk.com",
+    "status": "missing",
+    "error": "no usable candidate"
+  },
+  {
+    "slug": "neurorx",
+    "name": "NeuroRx",
+    "domain": "neurorx.com",
+    "status": "missing",
+    "error": "https://neurorx.com/sites/default/files/css/css_3bN77ZRCVkuKG_d8zd1yo3oXBFJ-OpMu1BLQolbWAQ4.css: cannot identify image file <_io.BytesIO object at 0x000001AC0DC4E070>; https://neurorx.com/sites/default/files/css/css_dGiAjLJViFpEUpnc5orJwtB4KWc6bCpo5WvPFhw_Sfw.css: cannot identify image file <_io.BytesIO object at 0x000001AC0DC4CF40>; https://neurorx.com/sites/default/files/css/css_47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU.css: cannot identify image file <_io.BytesIO object at 0x000001AC0DC4F290>"
+  },
+  {
+    "slug": "acadia-pharmaceuticals",
+    "name": "ACADIA Pharmaceuticals",
+    "domain": "acadia.com",
+    "homepage_url": "https://acadia.com/en-us",
+    "source_url": "https://acadia.com/s/medical-professional-and-patient_Z140Us5.webp",
+    "path": "assets/img/company-logos/acadia-pharmaceuticals.webp",
+    "score": 20,
+    "width": 1350,
+    "height": 901,
+    "status": "downloaded"
+  },
+  {
+    "slug": "copenhagen-vibe-frokjaer",
+    "name": "Copenhagen / Vibe Frokjaer",
+    "domain": "ku.dk",
+    "homepage_url": "https://www.ku.dk/",
+    "source_url": "https://www.ku.dk/fileadmin/_processed_/6/d/csm_220825_KU-IMM_004347.JPG_cddd8a5679.webp",
+    "path": "assets/img/company-logos/copenhagen-vibe-frokjaer.webp",
+    "score": 15,
+    "width": 767,
+    "height": 510,
+    "status": "downloaded"
+  },
+  {
+    "slug": "jiangsu-nhwa-pharmaceutical",
+    "name": "Jiangsu Nhwa Pharmaceutical",
+    "domain": "nhwa-group.com",
+    "status": "missing",
+    "error": "https://www.nhwa-group.com/resources/web/css/style.css: cannot identify image file <_io.BytesIO object at 0x000001AC0DC4F1A0>; https://www.nhwa-group.com/resources/web/css/responsive.css: cannot identify image file <_io.BytesIO object at 0x000001AC0DC4F150>; https://www.nhwa-group.com/resources/web/css/animate.css: cannot identify image file <_io.BytesIO object at 0x000001AC0DC4E7F0>"
+  },
+  {
+    "slug": "stanford-academic-consortia",
+    "name": "Stanford / academic consortia",
+    "domain": "stanford.edu",
+    "status": "missing",
+    "error": "https://www.stanford.edu/wp-content/themes/homesite17/style.css?ver=6.9.4: cannot identify image file <_io.BytesIO object at 0x000001AC0DCF6980>; https://www.stanford.edu/wp-content/themes/homesite17/css/master.min.css?ver=2021.04.15.11.26: cannot identify image file <_io.BytesIO object at 0x000001AC0D2CA390>; https://www.stanford.edu/wp-json/: cannot identify image file <_io.BytesIO object at 0x000001AC0E1A3D80>"
+  },
+  {
+    "slug": "sumitomo-pharma",
+    "name": "Sumitomo Pharma",
+    "domain": "sumitomo-pharma.com",
+    "homepage_url": "https://www.sumitomo-pharma.com/",
+    "source_url": "https://www.sumitomo-pharma.com/assets/img/kv/lead01.webp",
+    "path": "assets/img/company-logos/sumitomo-pharma.webp",
+    "score": 15,
+    "width": 744,
+    "height": 52,
+    "status": "downloaded"
+  }
+]

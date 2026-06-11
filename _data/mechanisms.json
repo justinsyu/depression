@@ -1,0 +1,186 @@
+[
+  {
+    "slug": "glutamatergic-nmda",
+    "name": "Glutamatergic - NMDA",
+    "count": 23,
+    "branded_count": 2,
+    "investigational_count": 21,
+    "description": "Agents acting on the NMDA glutamate receptor, including channel blockers, subunit-selective antagonists, and glycine-site modulators."
+  },
+  {
+    "slug": "serotonergic-psychedelic-psychoplastogen",
+    "name": "Serotonergic psychedelic / psychoplastogen",
+    "count": 15,
+    "branded_count": 0,
+    "investigational_count": 15,
+    "description": "Serotonin 5-HT2A receptor agonists and related psychoplastogens, including psilocybin, LSD, DMT, and 5-MeO-DMT programs."
+  },
+  {
+    "slug": "taar1-monoaminergic-dopaminergic",
+    "name": "TAAR1 / monoaminergic / dopaminergic",
+    "count": 15,
+    "branded_count": 0,
+    "investigational_count": 15,
+    "description": "TAAR1 agonists, novel reuptake inhibitors, and dopaminergic agents."
+  },
+  {
+    "slug": "other-mixed-unconfirmed",
+    "name": "Other / mixed / unconfirmed",
+    "count": 12,
+    "branded_count": 0,
+    "investigational_count": 12,
+    "description": "Candidates with mixed, novel, or publicly unconfirmed mechanisms."
+  },
+  {
+    "slug": "metabolic-mitochondrial-endocrine",
+    "name": "Metabolic / mitochondrial / endocrine",
+    "count": 11,
+    "branded_count": 0,
+    "investigational_count": 11,
+    "description": "Metabolic, mitochondrial, and hormonal agents, including thyroid, estrogen, and bioenergetic strategies."
+  },
+  {
+    "slug": "anti-inflammatory-immunomodulatory",
+    "name": "Anti-inflammatory / immunomodulatory",
+    "count": 9,
+    "branded_count": 0,
+    "investigational_count": 9,
+    "description": "Anti-cytokine antibodies and small-molecule anti-inflammatory agents tested as antidepressant strategies."
+  },
+  {
+    "slug": "atypical-antipsychotic-marketed",
+    "name": "Atypical antipsychotic (marketed)",
+    "count": 9,
+    "branded_count": 9,
+    "investigational_count": 0,
+    "description": "Atypical antipsychotic (marketed) agents in the depression archive."
+  },
+  {
+    "slug": "gabaergic-neuroactive-steroid",
+    "name": "GABAergic neuroactive steroid",
+    "count": 9,
+    "branded_count": 2,
+    "investigational_count": 7,
+    "description": "Neuroactive steroids that act as positive allosteric modulators of the GABA-A receptor."
+  },
+  {
+    "slug": "kappa-opioid-opioid-system",
+    "name": "Kappa-opioid / opioid system",
+    "count": 6,
+    "branded_count": 0,
+    "investigational_count": 6,
+    "description": "Kappa opioid receptor antagonists and other opioid-system modulators studied for depression."
+  },
+  {
+    "slug": "serotonin-norepinephrine-reuptake-inhibitor-snri",
+    "name": "Serotonin-norepinephrine reuptake inhibitor (SNRI)",
+    "count": 6,
+    "branded_count": 6,
+    "investigational_count": 0,
+    "description": "Serotonin-norepinephrine reuptake inhibitor (SNRI) agents in the depression archive."
+  },
+  {
+    "slug": "orexin-neuropeptide",
+    "name": "Orexin / neuropeptide",
+    "count": 5,
+    "branded_count": 0,
+    "investigational_count": 5,
+    "description": "Orexin receptor antagonists and neuropeptide-targeted agents."
+  },
+  {
+    "slug": "ion-channel-modulator",
+    "name": "Ion channel modulator",
+    "count": 4,
+    "branded_count": 0,
+    "investigational_count": 4,
+    "description": "Potassium (Kv7), sodium, and calcium channel modulators studied for mood disorders."
+  },
+  {
+    "slug": "monoamine-oxidase-inhibitor-maoi",
+    "name": "Monoamine oxidase inhibitor (MAOI)",
+    "count": 4,
+    "branded_count": 4,
+    "investigational_count": 0,
+    "description": "Monoamine oxidase inhibitor (MAOI) agents in the depression archive."
+  },
+  {
+    "slug": "cannabinoid",
+    "name": "Cannabinoid",
+    "count": 3,
+    "branded_count": 0,
+    "investigational_count": 3,
+    "description": "Cannabidiol and related cannabinoid programs."
+  },
+  {
+    "slug": "glutamatergic-ampa",
+    "name": "Glutamatergic - AMPA",
+    "count": 3,
+    "branded_count": 0,
+    "investigational_count": 3,
+    "description": "Positive allosteric modulators and antagonists of the AMPA glutamate receptor."
+  },
+  {
+    "slug": "norepinephrine-dopamine-reuptake-inhibitor-ndri",
+    "name": "Norepinephrine-dopamine reuptake inhibitor (NDRI)",
+    "count": 3,
+    "branded_count": 3,
+    "investigational_count": 0,
+    "description": "Norepinephrine-dopamine reuptake inhibitor (NDRI) agents in the depression archive."
+  },
+  {
+    "slug": "other-marketed-antidepressant",
+    "name": "Other marketed antidepressant",
+    "count": 3,
+    "branded_count": 3,
+    "investigational_count": 0,
+    "description": "Other marketed antidepressant agents in the depression archive."
+  },
+  {
+    "slug": "5-ht1a-receptor-agonist",
+    "name": "5-HT1A receptor agonist",
+    "count": 2,
+    "branded_count": 2,
+    "investigational_count": 0,
+    "description": "5-HT1A receptor agonist agents in the depression archive."
+  },
+  {
+    "slug": "cholinergic-nicotinic",
+    "name": "Cholinergic / nicotinic",
+    "count": 1,
+    "branded_count": 0,
+    "investigational_count": 1,
+    "description": "Muscarinic and nicotinic acetylcholine receptor modulators."
+  },
+  {
+    "slug": "melatonergic-antidepressant",
+    "name": "Melatonergic antidepressant",
+    "count": 1,
+    "branded_count": 1,
+    "investigational_count": 0,
+    "description": "Melatonergic antidepressant agents in the depression archive."
+  },
+  {
+    "slug": "multimodal-serotonergic-antidepressant",
+    "name": "Multimodal serotonergic antidepressant",
+    "count": 1,
+    "branded_count": 1,
+    "investigational_count": 0,
+    "description": "Multimodal serotonergic antidepressant agents in the depression archive."
+  },
+  {
+    "slug": "selective-serotonin-reuptake-inhibitor-ssri",
+    "name": "Selective serotonin reuptake inhibitor (SSRI)",
+    "count": 1,
+    "branded_count": 1,
+    "investigational_count": 0,
+    "description": "Selective serotonin reuptake inhibitor (SSRI) agents in the depression archive."
+  },
+  {
+    "slug": "serotonin-antagonist-and-reuptake-inhibitor-sari",
+    "name": "Serotonin antagonist and reuptake inhibitor (SARI)",
+    "count": 1,
+    "branded_count": 1,
+    "investigational_count": 0,
+    "description": "Serotonin antagonist and reuptake inhibitor (SARI) agents in the depression archive."
+  }
+]

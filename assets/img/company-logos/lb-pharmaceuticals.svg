@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" role="img" aria-label="LB Pharmaceuticals">
+  <path fill="#155d97" d="M50 0c-13.8 0-25 11.2-25 25v93c0 16.6 13.4 30 30 30h53c13.3 0 24-10.7 24-24s-10.7-24-24-24H75V25C75 11.2 63.8 0 50 0Z"/>
+  <path fill="#91aada" d="M75 0h24c13.8 0 25 11.2 25 25v19h13c29.8 0 54 23.7 54 52.9S166.8 150 137 150h-31c-17.1 0-31-13.9-31-31V0Z"/>
+  <path fill="#6f91c6" fill-opacity=".72" d="M75 100h33c13.3 0 24 10.7 24 24s-10.7 24-24 24h-3c-16.6 0-30-13.4-30-30v-18Z"/>
+  <circle cx="122" cy="96" r="15" fill="#000"/>
+</svg>

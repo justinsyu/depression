@@ -1,0 +1,68 @@
+{% comment %}
+Renders a sortable list of treatment rows. Parameters:
+  treatments  array of treatment records (required)
+  sort_by     initial sort key (default "stage")
+  sort_dir    initial sort direction (default "desc", most advanced first)
+{% endcomment %}
+{% assign treatments = include.treatments %}
+{% assign sort_by = include.sort_by | default: "stage" %}
+{% assign sort_dir = include.sort_dir | default: "desc" %}
+{% assign sorted = treatments | sort: "stage_rank" %}
+{% if sort_dir == "desc" %}
+  {% assign sorted = sorted | reverse %}
+{% endif %}
+
+<div class="document-list-block" data-document-list-block>
+  <div class="sort-toolbar" aria-label="Treatment sorting controls">
+    <label>
+      <span>Sort by</span>
+      <select data-sort-key>
+        <option value="stage"{% if sort_by == "stage" %} selected{% endif %}>Development stage</option>
+        <option value="name"{% if sort_by == "name" %} selected{% endif %}>Name</option>
+        <option value="company"{% if sort_by == "company" %} selected{% endif %}>Company</option>
+        <option value="indication"{% if sort_by == "indication" %} selected{% endif %}>Indication</option>
+        <option value="mechanism"{% if sort_by == "mechanism" %} selected{% endif %}>Mechanism</option>
+        <option value="type"{% if sort_by == "type" %} selected{% endif %}>Type</option>
+      </select>
+    </label>
+    <label>
+      <span>Order</span>
+      <select data-sort-dir>
+        <option value="asc"{% if sort_dir == "asc" %} selected{% endif %}>Ascending</option>
+        <option value="desc"{% if sort_dir == "desc" %} selected{% endif %}>Descending</option>
+      </select>
+    </label>
+  </div>
+
+  <ul class="document-list document-rows" data-sortable-documents>
+    {% for t in sorted %}
+      <li
+        data-name="{{ t.name | downcase | escape }}"
+        data-company="{{ t.company | downcase | escape }}"
+        data-indication="{{ t.indication_labels | join: ' ' | downcase | escape }}"
+        data-mechanism="{{ t.mechanism_category | downcase | escape }}"
+        data-type="{{ t.type | downcase | escape }}"
+        data-stage="{{ t.stage_rank }}"
+        style="--row-primary: {{ t.primary_color }};"
+      >
+        <a class="document-row-link" href="{{ t.page_url | relative_url }}">
+          <span class="document-row-chip" aria-label="Company {{ t.company_code }}">{{ t.company_code }}</span>
+          <span class="document-row-body">
+            <span class="document-row-title">{{ t.name }}</span>
+            <span class="document-row-meta">
+              <span class="document-row-sponsor">{{ t.company }}</span>
+              {% if t.ingredient %}<span>{{ t.ingredient }}</span>{% endif %}
+              <span>{{ t.mechanism_category }}</span>
+              <span>{{ t.indication_labels | join: ", " }}</span>
+              {% if t.nct != "" and t.nct != "unconfirmed" %}<span>{{ t.nct }}</span>{% endif %}
+            </span>
+            {% if t.notes %}<span class="document-row-summary">{{ t.notes }}</span>{% endif %}
+          </span>
+          <span class="document-row-year">
+            <span class="stage-pill stage-{{ t.stage_rank }}">{{ t.stage }}</span>
+          </span>
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+</div>

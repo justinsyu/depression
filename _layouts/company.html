@@ -1,0 +1,51 @@
+---
+layout: default
+---
+
+{% assign profile = site.data.companies | where: "slug", page.company_slug | first %}
+{% assign rows = site.data.treatments | where: "company_slug", page.company_slug %}
+{% assign branded = rows | where: "type", "Branded marketed" %}
+{% assign invest = rows | where: "type", "Investigational" %}
+{% assign mechs = rows | map: "mechanism_category" | uniq | sort %}
+
+<section
+  class="company-hero"
+  style="--company-primary: {{ profile.primary }}; --company-secondary: {{ profile.secondary }}; --company-accent: {{ profile.accent }}; --company-highlight: {{ profile.highlight }};"
+>
+  <div class="company-hero-content">
+    <div class="brand-chip-row">
+      <span class="brand-chip">{{ profile.code }}</span>
+      <span class="brand-chip-sponsor">{{ profile.type }}</span>
+    </div>
+    <h1>{{ profile.name }}</h1>
+    <p class="lead">Depression treatments in this archive attributed to {{ profile.name }}, with marketed brands and Phase 2 or later investigational candidates.</p>
+  </div>
+</section>
+
+<section class="summary-grid" aria-label="{{ profile.name }} summary">
+  <div>
+    <strong>Treatments</strong>
+    <span>{{ rows | size }}</span>
+  </div>
+  <div>
+    <strong>Branded</strong>
+    <span>{{ branded | size }}</span>
+  </div>
+  <div>
+    <strong>Investigational</strong>
+    <span>{{ invest | size }}</span>
+  </div>
+  <div>
+    <strong>Mechanisms</strong>
+    <span>{% if mechs.size > 0 %}{{ mechs | join: ", " }}{% else %}Not categorized{% endif %}</span>
+  </div>
+</section>
+
+<section>
+  <h2>{{ profile.short_name }} treatments</h2>
+  {% if rows.size > 0 %}
+    {% include treatment_list.html treatments=rows sort_by="stage" sort_dir="desc" %}
+  {% else %}
+    <p class="empty-state">No treatments are recorded for this company yet.</p>
+  {% endif %}
+</section>

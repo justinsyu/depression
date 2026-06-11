@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Depression Archive: Next-Step Options Explained</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --background:#ffffff; --text:#06254a; --body:#3c3c3c; --muted:#68717c;
+    --border:#ebeceb; --border-strong:#d9d9d9;
+    --navy:#06254a; --blue:#1c71ed; --teal:#22b3cd; --pink:#ea18a8; --green:#00844f;
+    --font-body:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    --font-display:"Newsreader",Georgia,"Times New Roman",serif;
+    --font-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--background);color:var(--body);font-family:var(--font-body);line-height:1.6;}
+  .wrap{max-width:54rem;margin:0 auto;padding:3rem 1.5rem 4rem;}
+  header.page{border-bottom:1px solid color-mix(in srgb,var(--navy) 32%,var(--border-strong));padding-bottom:1.4rem;margin-bottom:2rem;}
+  .eyebrow{margin:0 0 .6rem;color:var(--blue);font-size:.66rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;}
+  h1{margin:0;font-family:var(--font-display);font-weight:500;font-size:clamp(2rem,4vw,2.9rem);line-height:1.1;letter-spacing:-.005em;color:var(--text);}
+  .lead{margin:1rem 0 0;color:var(--muted);font-size:1.05rem;max-width:46rem;text-wrap:pretty;}
+  .meta-note{margin-top:1rem;font-family:var(--font-mono);font-size:.78rem;color:var(--muted);}
+
+  .legend{display:flex;flex-wrap:wrap;gap:1.4rem;margin:1.6rem 0 0;font-size:.82rem;}
+  .legend span{display:inline-flex;align-items:center;gap:.45rem;color:var(--muted);}
+  .swatch{width:.85rem;height:.85rem;border-radius:2px;display:inline-block;}
+
+  .option{margin:2.4rem 0;border:1px solid var(--border-strong);border-left:4px solid var(--accent,var(--navy));border-radius:2px;padding:1.5rem 1.6rem 1.7rem;}
+  .option.b{--accent:var(--blue);}
+  .option.c{--accent:var(--teal);}
+  .option.d{--accent:var(--pink);}
+  .option-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap;}
+  .tag{font-family:var(--font-mono);font-size:.74rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--accent,var(--navy));padding:.26rem .55rem;border-radius:2px;}
+  .option h2{margin:0;font-family:var(--font-display);font-weight:500;font-size:1.5rem;letter-spacing:-.005em;color:var(--text);}
+  .summary{margin:.55rem 0 1.1rem;color:var(--text);font-size:1.02rem;font-weight:500;}
+
+  h3{margin:1.3rem 0 .4rem;font-family:var(--font-body);font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .option p{margin:.35rem 0;}
+  .plain{margin:.5rem 0 .2rem;padding:1rem 1.1rem;border-left:3px solid var(--accent,var(--navy));background:color-mix(in srgb,var(--accent,var(--navy)) 7%,transparent);border-radius:0 2px 2px 0;}
+  .plain .label{display:block;font-family:var(--font-body);font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent,var(--navy));margin-bottom:.35rem;}
+  .plain p{margin:.2rem 0;color:var(--text);}
+  ul.touch{margin:.4rem 0 0;padding-left:1.1rem;}
+  ul.touch li{margin:.25rem 0;}
+  code{font-family:var(--font-mono);font-size:.85em;background:#f3f6f9;padding:.08rem .3rem;border-radius:3px;color:var(--navy);}
+
+  .effort{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:.6rem;}
+  .effort div{min-width:8rem;}
+  .effort strong{display:block;font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .effort span{display:block;margin-top:.2rem;font-family:var(--font-display);font-size:1.1rem;color:var(--text);}
+
+  table.compare{width:100%;border-collapse:collapse;margin:1.2rem 0 0;font-size:.92rem;border-top:1px solid var(--text);border-bottom:1px solid var(--text);}
+  table.compare th,table.compare td{text-align:left;vertical-align:top;padding:.7rem 1rem .7rem 0;border-bottom:1px solid var(--border-strong);}
+  table.compare th{font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--text);}
+  table.compare td:first-child{font-weight:600;color:var(--text);}
+  table.compare tr:last-child td{border-bottom:0;}
+
+  .closing{margin-top:2.4rem;padding-top:1.4rem;border-top:1px solid var(--border-strong);color:var(--muted);font-size:.95rem;}
+  h2.section{font-family:var(--font-display);font-weight:500;font-size:1.5rem;color:var(--text);margin:2.6rem 0 .4rem;padding-bottom:.5rem;border-bottom:1px solid var(--border-strong);}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="page">
+    <p class="eyebrow">Depression Treatments Archive</p>
+    <h1>Three next-step options, explained</h1>
+    <p class="lead">After building the two datasets and the browsable site, three follow-on options were offered. Each is described below in technical terms and in plain language. The three are independent, so any one, any pair, or all three can be done.</p>
+    <p class="meta-note">Reference: 147 treatments (35 branded, 112 investigational) across 98 sponsors, as of 2026-06-08.</p>
+    <div class="legend">
+      <span><i class="swatch" style="background:var(--blue)"></i> Option B: data coverage</span>
+      <span><i class="swatch" style="background:var(--teal)"></i> Option C: summary views</span>
+      <span><i class="swatch" style="background:var(--pink)"></i> Option D: per-drug pages</span>
+    </div>
+  </header>
+
+  <!-- OPTION B -->
+  <section class="option b">
+    <div class="option-head">
+      <span class="tag">Option B</span>
+      <h2>Expand the academic repurposing long tail</h2>
+    </div>
+    <p class="summary">Run additional, targeted searches to capture more of the small, university-run trials that test already-approved medicines for depression.</p>
+
+    <h3>In technical terms</h3>
+    <p>The saturation assessment rated industry mid-to-late-stage programs as high-confidence and complete, but rated the tail of academic and investigator-initiated Phase 2/3 repurposing trials as only moderate-confidence. That tail includes agents such as statins, SGLT2 inhibitors (for example empagliflozin, dapagliflozin), anti-inflammatories, and nutraceutical-grade compounds run as registered drug programs. These are dispersed across many small single-site studies with inconsistent naming, so the current dataset samples them rather than enumerating them exhaustively.</p>
+    <p>This option runs further ClinicalTrials.gov sweeps scoped specifically to academic and government lead sponsors, by drug class and by repurposed-agent name, until a query round returns no new qualifying trial. New rows would be added to <code>investigational_depression_treatments_phase2plus.csv</code>, most carrying an academic sponsor and a repurposed mechanism.</p>
+
+    <div class="plain">
+      <span class="label">In plain language</span>
+      <p>Right now the list is very thorough for drugs being developed by pharmaceutical companies, but only partly covers the smaller studies run by universities and hospitals that test existing medicines (cholesterol pills, diabetes drugs, anti-inflammatories) to see whether they also help depression.</p>
+      <p>This option goes back and digs up more of those smaller academic studies so the catalog is more complete. The trade-off is that it adds many early, small experiments that often do not lead to an approved treatment, so the list gets longer and a bit noisier.</p>
+    </div>
+
+    <h3>What it would change</h3>
+    <ul class="touch">
+      <li>More rows in the investigational CSV, mostly academic sponsors and repurposed drugs.</li>
+      <li>An optional new column flagging "novel agent" versus "repurposed approved drug" so the two can be filtered apart.</li>
+      <li>An updated saturation note documenting the additional query rounds.</li>
+    </ul>
+
+    <div class="effort">
+      <div><strong>Effort</strong><span>Low to moderate</span></div>
+      <div><strong>Mainly adds</strong><span>Data rows</span></div>
+      <div><strong>Best if you want</strong><span>Maximum completeness</span></div>
+    </div>
+  </section>
+
+  <!-- OPTION C -->
+  <section class="option c">
+    <div class="option-head">
+      <span class="tag">Option C</span>
+      <h2>Add a per-sponsor pipeline rollup</h2>
+    </div>
+    <p class="summary">Add summary scorecards and a simple pipeline chart that aggregate each company's depression portfolio by stage, indication, and mechanism.</p>
+
+    <h3>In technical terms</h3>
+    <p>Each sponsor page currently lists that sponsor's treatments as a sortable table. This option adds an aggregated rollup: counts by development stage (marketed, Phase 3, Phase 2/3, Phase 2), by target indication, and by mechanism category, rendered as a compact pipeline visualization (for example stage columns or a small bar strip). It can also include a single cross-sponsor landscape page, such as a sponsor-by-stage matrix, to show the competitive field at a glance.</p>
+    <p>Implementation extends <code>scripts/build_site_data.py</code> to compute the per-sponsor aggregates into the data files, plus a rollup section in the sponsor layout and an optional <code>/landscape/</code> page. It reuses the existing chart and stat-grid styling already present in the stylesheet.</p>
+
+    <div class="plain">
+      <span class="label">In plain language</span>
+      <p>A bird's-eye summary for each company: how many depression drugs it has, how far along each one is, and which conditions they target, shown as a simple chart instead of only a list. Think of it as a one-glance scorecard per company.</p>
+      <p>Plus an optional overall map showing who is developing what and at which stage, so you can compare companies side by side without reading every table.</p>
+    </div>
+
+    <h3>What it would change</h3>
+    <ul class="touch">
+      <li>A summary block and small pipeline chart at the top of each sponsor page.</li>
+      <li>Optionally a new <code>/landscape/</code> page comparing sponsors across stages.</li>
+      <li>Aggregate counts added to the generated data files.</li>
+    </ul>
+
+    <div class="effort">
+      <div><strong>Effort</strong><span>Moderate</span></div>
+      <div><strong>Mainly adds</strong><span>Summary views</span></div>
+      <div><strong>Best if you want</strong><span>Competitive overview</span></div>
+    </div>
+  </section>
+
+  <!-- OPTION D -->
+  <section class="option d">
+    <div class="option-head">
+      <span class="tag">Option D</span>
+      <h2>Add individual per-treatment detail pages</h2>
+    </div>
+    <p class="summary">Give each of the 147 treatments its own page with a permanent link, so any single drug can be shared, cited, and found by search engines.</p>
+
+    <h3>In technical terms</h3>
+    <p>Generate one page per treatment (for example <code>/treatments/&lt;slug&gt;/</code>), each rendering all of that drug's fields (mechanism, indication, stage, status, trial identifiers, regions, generic availability, notes, and source links) with structured metadata (JSON-LD) for citation and search indexing. This mirrors the per-document pages in the <code>retina-data</code> site. Treatment rows in the tables would link to these internal pages, which in turn link out to the external source such as ClinicalTrials.gov or the manufacturer information page.</p>
+    <p>Implementation adds a stub page per treatment from <code>scripts/build_site_data.py</code> and a <code>treatment.html</code> layout. The work is mostly mechanical generation. Per-drug narrative text can be added later if wanted.</p>
+
+    <div class="plain">
+      <span class="label">In plain language</span>
+      <p>Give every single drug its own web page with a permanent web address, so you can link to or cite one specific treatment directly, and so search engines can find each drug on its own.</p>
+      <p>Right now, clicking a drug in a table sends you straight to an outside website (such as ClinicalTrials.gov). With this option, clicking would first open a page on this site dedicated to that one drug, which then links out to the original source.</p>
+    </div>
+
+    <h3>What it would change</h3>
+    <ul class="touch">
+      <li>147 new pages, one per treatment, each with a stable URL.</li>
+      <li>Table rows link to internal drug pages instead of directly to external sources.</li>
+      <li>Better citation and search visibility for individual treatments.</li>
+    </ul>
+
+    <div class="effort">
+      <div><strong>Effort</strong><span>Moderate</span></div>
+      <div><strong>Mainly adds</strong><span>Pages and links</span></div>
+      <div><strong>Best if you want</strong><span>Citable, linkable drugs</span></div>
+    </div>
+  </section>
+
+  <!-- COMPARISON -->
+  <h2 class="section">Side by side</h2>
+  <table class="compare">
+    <thead>
+      <tr><th>Option</th><th>One-line purpose</th><th>Effort</th><th>What it mainly produces</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>B. Repurposing long tail</td><td>Make the data more complete by adding small academic studies</td><td>Low to moderate</td><td>More data rows</td></tr>
+      <tr><td>C. Per-sponsor rollup</td><td>Summarize each company's portfolio and the overall field</td><td>Moderate</td><td>Summary charts and views</td></tr>
+      <tr><td>D. Per-treatment pages</td><td>Give every drug its own citable, linkable page</td><td>Moderate</td><td>147 new pages</td></tr>
+    </tbody>
+  </table>
+
+  <p class="closing">The three options are independent and can be combined. A natural sequence, if all are wanted, is B first (so the underlying data is as complete as possible), then C and D (which present that data in new ways). Tell me which one or which combination to build next.</p>
+
+</div>
+</body>
+</html>
